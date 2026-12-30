@@ -7,7 +7,7 @@
 // @description:zh-CN  预读+翻页..全加速你的浏览体验
 // @description:zh-TW  预读+翻页..全加速你的浏览体验
 // @author       Mach6
-// @version      8.0.1.4
+// @version      8.0.1.5
 // @homepageURL  https://github.com/downroad/Super-preloader
 // @downloadURL  https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
 // @updateURL    https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
@@ -74,7 +74,7 @@
 (function () {
 
 	function getDefaultExportFromCjs (x) {
-		return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, 'default') ? x['default'] : x;
+		return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, 'default') ? x.default : x;
 	}
 
 	/**
@@ -380,7 +380,7 @@
 
 		// Add methods to `ListCache`.
 		ListCache.prototype.clear = listCacheClear;
-		ListCache.prototype['delete'] = listCacheDelete;
+		ListCache.prototype.delete = listCacheDelete;
 		ListCache.prototype.get = listCacheGet;
 		ListCache.prototype.has = listCacheHas;
 		ListCache.prototype.set = listCacheSet;
@@ -431,7 +431,7 @@
 		hasRequired_stackDelete = 1;
 		function stackDelete(key) {
 		  var data = this.__data__,
-		      result = data['delete'](key);
+		      result = data.delete(key);
 
 		  this.size = data.size;
 		  return result;
@@ -1149,7 +1149,7 @@
 
 		// Add methods to `Hash`.
 		Hash.prototype.clear = hashClear;
-		Hash.prototype['delete'] = hashDelete;
+		Hash.prototype.delete = hashDelete;
 		Hash.prototype.get = hashGet;
 		Hash.prototype.has = hashHas;
 		Hash.prototype.set = hashSet;
@@ -1258,7 +1258,7 @@
 		 * @returns {boolean} Returns `true` if the entry was removed, else `false`.
 		 */
 		function mapCacheDelete(key) {
-		  var result = getMapData(this, key)['delete'](key);
+		  var result = getMapData(this, key).delete(key);
 		  this.size -= result ? 1 : 0;
 		  return result;
 		}
@@ -1380,7 +1380,7 @@
 
 		// Add methods to `MapCache`.
 		MapCache.prototype.clear = mapCacheClear;
-		MapCache.prototype['delete'] = mapCacheDelete;
+		MapCache.prototype.delete = mapCacheDelete;
 		MapCache.prototype.get = mapCacheGet;
 		MapCache.prototype.has = mapCacheHas;
 		MapCache.prototype.set = mapCacheSet;
@@ -1459,7 +1459,7 @@
 
 		// Add methods to `Stack`.
 		Stack.prototype.clear = stackClear;
-		Stack.prototype['delete'] = stackDelete;
+		Stack.prototype.delete = stackDelete;
 		Stack.prototype.get = stackGet;
 		Stack.prototype.has = stackHas;
 		Stack.prototype.set = stackSet;
@@ -1697,8 +1697,8 @@
 		      break;
 		    }
 		  }
-		  stack['delete'](array);
-		  stack['delete'](other);
+		  stack.delete(array);
+		  stack.delete(other);
 		  return result;
 		}
 
@@ -1883,7 +1883,7 @@
 		      // Recursively compare objects (susceptible to call stack limits).
 		      stack.set(object, other);
 		      var result = equalArrays(convert(object), convert(other), bitmask, customizer, equalFunc, stack);
-		      stack['delete'](object);
+		      stack.delete(object);
 		      return result;
 
 		    case symbolTag:
@@ -2906,8 +2906,8 @@
 		      result = false;
 		    }
 		  }
-		  stack['delete'](object);
-		  stack['delete'](other);
+		  stack.delete(object);
+		  stack.delete(other);
 		  return result;
 		}
 
@@ -5063,7 +5063,7 @@
 			    };
 
 			    // ES6 default export, for compatibility
-			    defaultLogger['default'] = defaultLogger;
+			    defaultLogger.default = defaultLogger;
 
 			    return defaultLogger;
 			})); 
@@ -5091,7 +5091,7 @@
 	  }
 	}
 
-	var version="8.0.1.4";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
+	var version="8.0.1.5";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
 
 	// Information of script
 	const now = new Date();
@@ -6592,15 +6592,15 @@
 	var en_US$1={spinner:{update:"Updating ....",reset:"Reseting ...."}};var zh_CN$1={spinner:{update:"更新中 ....",reset:"重置中 ...."}};var i8n = {en_US:en_US$1,zh_CN:zh_CN$1};
 
 	const en_US = {};
-	en_US["upgradeNotification"] = anonymous$6;
+	en_US.upgradeNotification = anonymous$6;
 	en_US["sp-prefs"] = anonymous$5;
-	en_US["floatWindow"] = anonymous$4;
+	en_US.floatWindow = anonymous$4;
 	const zh_CN = {};
-	zh_CN["upgradeNotification"] = anonymous$3;
+	zh_CN.upgradeNotification = anonymous$3;
 	zh_CN["sp-prefs"] = anonymous$2;
-	zh_CN["floatWindow"] = anonymous$1;
+	zh_CN.floatWindow = anonymous$1;
 	const jsonTemplate = {};
-	jsonTemplate["spinner"] = anonymous;
+	jsonTemplate.spinner = anonymous;
 	const ejs = {
 	  en_US,
 	  zh_CN
@@ -11873,7 +11873,7 @@
 	          }
 	          if (paged >= SSS.a_maxpage) {
 	            logger.debug("[Super-preloader]", "Reached the set maximum number of page turns ".concat(SSS.a_maxpage));
-	            notice('<b>Status</b>:' + 'Reached the set maximum number of page turns:<b style="color:red">' + SSS.a_maxpage + '</b>');
+	            notice('<b>Status</b>:Reached the set maximum number of page turns:<b style="color:red">' + SSS.a_maxpage + '</b>');
 	            removeL();
 	            return;
 	          }
@@ -11944,17 +11944,17 @@
 	            if (pause) {
 	              floatWO.updateColor('Apause');
 	              if (userLang === 'zh_CN') {
-	                notice('<b>状态</b>:' + '自动翻页<span style="color:red!important;"><b> 暂停</b></span>.', prefs.disappearDelay);
+	                notice('<b>状态</b>:自动翻页<span style="color:red!important;"><b> 暂停</b></span>.', prefs.disappearDelay);
 	              } else {
-	                notice('<b>Status</b>:' + 'Autopager<span style="color:red!important;"><b> Pause</b></span>.', prefs.disappearDelay);
+	                notice('<b>Status</b>:Autopager<span style="color:red!important;"><b> Pause</b></span>.', prefs.disappearDelay);
 	              }
 	            } else {
 	              floatWO.updateColor('autopager');
 	              floatWO.CmodeIcon('hide');
 	              if (userLang === 'zh_CN') {
-	                notice('<b>状态</b>:' + '自动翻页<span style="color:red!important;"><b> 启用</b></span>.');
+	                notice('<b>状态</b>:自动翻页<span style="color:red!important;"><b> 启用</b></span>.');
 	              } else {
-	                notice('<b>Status</b>:' + 'Autopager<span style="color:red!important;"><b> Enable</b></span>.');
+	                notice('<b>Status</b>:Autopager<span style="color:red!important;"><b> Enable</b></span>.');
 	              }
 	            }
 	            scroll();
@@ -12006,7 +12006,7 @@
 	            if (value > 0) {
 	              ipagesmode = true;
 	              ipagesnumber = value + paged;
-	              notice('<b>Status</b>:' + 'Current number of pages turned: <b>' + paged + '</b>,' + 'Continue to turn page <b style="color:red!important;">' + ipagesnumber + '</b>');
+	              notice('<b>Status</b>:Current number of pages turned: <b>' + paged + '</b>,Continue to turn page <b style="color:red!important;">' + ipagesnumber + '</b>');
 	              if (SSS.a_manualA) await insertedIntoDoc();
 	              scroll();
 	            }
@@ -12073,7 +12073,7 @@
                 margin:0!important;\
                 padding:0!important;\
             ';
-	          iframe.addEventListener('load', function (e) {
+	          iframe.addEventListener('load', function onIframeLoad(e) {
 	            //@ts-ignore
 	            const body = e.currentTarget.contentDocument.body;
 	            if (body && body.firstChild) {
@@ -12081,7 +12081,7 @@
 	              floatWO.CmodeIcon('hide');
 	              floatWO.loadedIcon('show');
 	              //@ts-ignore
-	              e.currentTarget.removeEventListener('load', arguments.callee, false);
+	              e.currentTarget.removeEventListener('load', onIframeLoad, false);
 	              if (SSS.lazyImgSrc) {
 	                handleLazyImgSrc(SSS.lazyImgSrc, body);
 	              }
@@ -12090,7 +12090,7 @@
 	          if (SSS.viewcontent) {
 	            const container = cContainer();
 	            container.div.style.display = 'block';
-	            container.div2.innerHTML = 'iframe full prefetch: ' + '<br />' + 'Prefetch URL: ' + '<b>' + nextlink + '</b>';
+	            container.div2.innerHTML = 'iframe full prefetch: <br />Prefetch URL: <b>' + nextlink + '</b>';
 	            iframe.height = '300px';
 	            container.div.appendChild(iframe);
 	          } else {
@@ -12132,7 +12132,7 @@
 	            var container = cContainer();
 	            var div = container.div;
 	            i = iarray.length;
-	            container.div2.innerHTML = 'Number of prefetched pictures: ' + '<b>' + i + '</b>' + '<br />' + 'Prefetch URL:' + '<b>' + nextlink + '</b>';
+	            container.div2.innerHTML = 'Number of prefetched pictures: <b>' + i + '</b><br />Prefetch URL:<b>' + nextlink + '</b>';
 	            logger.info("[Super-preloader]", 'Number of prefetched pictures: ' + i + ', Prefetch URL: ' + nextlink);
 	            for (i -= 1; i >= 0; i--) {
 	              div.appendChild(iarray[i]);
