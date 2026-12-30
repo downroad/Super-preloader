@@ -7,7 +7,7 @@
 // @description:zh-CN  预读+翻页..全加速你的浏览体验
 // @description:zh-TW  预读+翻页..全加速你的浏览体验
 // @author       Mach6
-// @version      8.0.1.5
+// @version      8.0.1.6
 // @homepageURL  https://github.com/downroad/Super-preloader
 // @downloadURL  https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
 // @updateURL    https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
@@ -28,7 +28,7 @@
 // @grant        GM.registerMenuCommand
 // @connect      wedata.net
 // @connect      github.io
-// @connect      1.1.1.1
+// @connect      dns.alidns.com
 // @run-at       document-idle
 // @include      http*
 // @exclude      http*://mail.google.com/*
@@ -5091,7 +5091,7 @@
 	  }
 	}
 
-	var version="8.0.1.5";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
+	var version="8.0.1.6";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
 
 	// Information of script
 	const now = new Date();
@@ -5130,7 +5130,7 @@
 	};
 
 	// Meta for userscript
-	// "// ==UserScript==\n// @name         ".concat(SCRIPT_INFO.name, "\n// @name:zh-CN   ").concat(SCRIPT_INFO['name-CN'], "\n// @name:zh-TW   ").concat(SCRIPT_INFO['name-CN'], "\n// @namespace    ").concat(SCRIPT_INFO.namespace, "\n// @description  Preload and Autopager\n// @description:zh-CN  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @description:zh-TW  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @author       ").concat(SCRIPT_INFO.author, "\n// @version      ").concat(SCRIPT_INFO.version, "\n// @homepageURL  ").concat(SCRIPT_INFO.homepageURL, "\n// @downloadURL  ").concat(SCRIPT_INFO.downloadURL, "\n// @updateURL    ").concat(SCRIPT_INFO.updateURL, "\n// @supportURL   ").concat(SCRIPT_INFO.feedbackURL, "\n// @icon         ").concat(SCRIPT_INFO.icon, "\n// @require      https://cdn.jsdelivr.net/gh/machsix/gm4-polyfill@2.0/gm4-polyfill-mach6-legacy.js\n// @grant        GM.getValue\n// @grant        GM_getValue\n// @grant        GM.setValue\n// @grant        GM_setValue\n// @grant        GM.notification\n// @grant        GM_notification\n// @grant        GM.xmlHttpRequest\n// @grant        GM_xmlhttpRequest\n// @grant        GM.info\n// @grant        GM_info\n// @grant        GM_registerMenuCommand\n// @grant        GM.registerMenuCommand\n// @connect      wedata.net\n// @connect      github.io\n// @connect      1.1.1.1\n// @run-at       document-idle\n// @include      http*\n// @exclude      http*://mail.google.com/*\n// @exclude      http*://maps.google*\n// @exclude      http*://www.google.com/reader*\n// @exclude      http*://www.google.com/calendar*\n// @exclude      https://docs.google.com/*\n// @exclude      http*://app.yinxiang.com/*\n// @exclude      http*://www.dropbox.com/*\n// @exclude      http*://www.toodledo.com/*\n// @exclude      http*://cloud.feedly.com/*\n// @exclude      http*://weibo.com/*\n// @exclude      http*://w.qq.com/*\n// @exclude      http*://web2.qq.com/*\n// @exclude      http*://openapi.qzone.qq.com/*\n// @exclude      http*://*cloud.vip.xunlei.com/*\n// @exclude      http*://www.wumii.com/*\n// @exclude      http*://pan.baidu.com/*\n// @exclude      http*://yun.baidu.com/*\n// @exclude      http*://www.cnbeta.com/*\n// @exclude      http*://www.youku.com/\n// @exclude      http*://v.youku.com/*\n// @exclude      http*://www.iqiyi.com/*\n// @exclude      http*://www.duokan.com/reader/*\n// @exclude      https://www.kohls.com/*\n// @exclude      http*://list.jd.com/*\n// @exclude      http*://eclick.baidu.com/*\n// @exclude      http*://googleads.g.doubleclick.net/*\n// @exclude      http*://pos.baidu.com/*\n// @exclude      http*://tpc.googlesyndication.com/*\n// @exclude      http*://ad.doubleclick.net/*\n// @exclude      http*://ad.agrantsem.com/*\n// @exclude      http*://www.youtube.com/embed/*\n// @exclude      https://assets.tumblr.com/*\n// @exclude      http*://www.paypal.com/*\n// @exclude      http*://dash.cloudflare.com/*\n// @exclude      http*://assets.tumblr.com/*\n// @exclude      http*://www.tumblr.com/video/*\n// @exclude      http*://*.awsapps.com/*\n// @exclude      http*://www.commcarehq.org/accounts/login/*\n// @exclude      http*://simkl.com/*\n// ==/UserScript==\n");
+	// "// ==UserScript==\n// @name         ".concat(SCRIPT_INFO.name, "\n// @name:zh-CN   ").concat(SCRIPT_INFO['name-CN'], "\n// @name:zh-TW   ").concat(SCRIPT_INFO['name-CN'], "\n// @namespace    ").concat(SCRIPT_INFO.namespace, "\n// @description  Preload and Autopager\n// @description:zh-CN  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @description:zh-TW  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @author       ").concat(SCRIPT_INFO.author, "\n// @version      ").concat(SCRIPT_INFO.version, "\n// @homepageURL  ").concat(SCRIPT_INFO.homepageURL, "\n// @downloadURL  ").concat(SCRIPT_INFO.downloadURL, "\n// @updateURL    ").concat(SCRIPT_INFO.updateURL, "\n// @supportURL   ").concat(SCRIPT_INFO.feedbackURL, "\n// @icon         ").concat(SCRIPT_INFO.icon, "\n// @require      https://cdn.jsdelivr.net/gh/machsix/gm4-polyfill@2.0/gm4-polyfill-mach6-legacy.js\n// @grant        GM.getValue\n// @grant        GM_getValue\n// @grant        GM.setValue\n// @grant        GM_setValue\n// @grant        GM.notification\n// @grant        GM_notification\n// @grant        GM.xmlHttpRequest\n// @grant        GM_xmlhttpRequest\n// @grant        GM.info\n// @grant        GM_info\n// @grant        GM_registerMenuCommand\n// @grant        GM.registerMenuCommand\n// @connect      wedata.net\n// @connect      github.io\n// @connect      dns.alidns.com\n// @run-at       document-idle\n// @include      http*\n// @exclude      http*://mail.google.com/*\n// @exclude      http*://maps.google*\n// @exclude      http*://www.google.com/reader*\n// @exclude      http*://www.google.com/calendar*\n// @exclude      https://docs.google.com/*\n// @exclude      http*://app.yinxiang.com/*\n// @exclude      http*://www.dropbox.com/*\n// @exclude      http*://www.toodledo.com/*\n// @exclude      http*://cloud.feedly.com/*\n// @exclude      http*://weibo.com/*\n// @exclude      http*://w.qq.com/*\n// @exclude      http*://web2.qq.com/*\n// @exclude      http*://openapi.qzone.qq.com/*\n// @exclude      http*://*cloud.vip.xunlei.com/*\n// @exclude      http*://www.wumii.com/*\n// @exclude      http*://pan.baidu.com/*\n// @exclude      http*://yun.baidu.com/*\n// @exclude      http*://www.cnbeta.com/*\n// @exclude      http*://www.youku.com/\n// @exclude      http*://v.youku.com/*\n// @exclude      http*://www.iqiyi.com/*\n// @exclude      http*://www.duokan.com/reader/*\n// @exclude      https://www.kohls.com/*\n// @exclude      http*://list.jd.com/*\n// @exclude      http*://eclick.baidu.com/*\n// @exclude      http*://googleads.g.doubleclick.net/*\n// @exclude      http*://pos.baidu.com/*\n// @exclude      http*://tpc.googlesyndication.com/*\n// @exclude      http*://ad.doubleclick.net/*\n// @exclude      http*://ad.agrantsem.com/*\n// @exclude      http*://www.youtube.com/embed/*\n// @exclude      https://assets.tumblr.com/*\n// @exclude      http*://www.paypal.com/*\n// @exclude      http*://dash.cloudflare.com/*\n// @exclude      http*://assets.tumblr.com/*\n// @exclude      http*://www.tumblr.com/video/*\n// @exclude      http*://*.awsapps.com/*\n// @exclude      http*://www.commcarehq.org/accounts/login/*\n// @exclude      http*://simkl.com/*\n// ==/UserScript==\n");
 
 	const Tween = {
 	  Linear: function Linear(t, b, c, d) {
@@ -7800,7 +7800,7 @@
 	  if (serverIpCache.has(hostname)) return serverIpCache.get(hostname);
 	  const ipv4Regex = /^(\d{1,3}\.){3}\d{1,3}$/;
 	  try {
-	    const res = await got$1.get('https://1.1.1.1/dns-query', {
+	    const res = await got$1.get('https://dns.alidns.com/resolve', {
 	      searchParams: {
 	        name: hostname,
 	        type: 'A'
