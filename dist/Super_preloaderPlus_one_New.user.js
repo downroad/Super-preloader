@@ -7,7 +7,7 @@
 // @description:zh-CN  预读+翻页..全加速你的浏览体验
 // @description:zh-TW  预读+翻页..全加速你的浏览体验
 // @author       Mach6
-// @version      8.0.1.2
+// @version      8.0.1.3
 // @homepageURL  https://github.com/downroad/Super-preloader
 // @downloadURL  https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
 // @updateURL    https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
@@ -5091,7 +5091,7 @@
 	  }
 	}
 
-	var version="8.0.1.2";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
+	var version="8.0.1.3";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
 
 	// Information of script
 	const now = new Date();
@@ -11603,9 +11603,9 @@
 	            }
 	            div.appendChild(createDOM('a', {
 	              attr: {
-	                class: 'sp-sp-nextlink',
-	                target: '_blank',
-	                href: currentUrl,
+                class: 'sp-sp-nextlink',
+                // target: '_blank',
+                href: currentUrl,
 	                title: currentUrl
 	              },
 	              innerHTML: pageStr
