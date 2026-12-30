@@ -7,7 +7,7 @@
 // @description:zh-CN  预读+翻页..全加速你的浏览体验
 // @description:zh-TW  预读+翻页..全加速你的浏览体验
 // @author       Mach6
-// @version      8.0.1.3
+// @version      8.0.1.4
 // @homepageURL  https://github.com/downroad/Super-preloader
 // @downloadURL  https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
 // @updateURL    https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
@@ -5091,7 +5091,7 @@
 	  }
 	}
 
-	var version="8.0.1.3";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
+	var version="8.0.1.4";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
 
 	// Information of script
 	const now = new Date();
@@ -5130,7 +5130,7 @@
 	};
 
 	// Meta for userscript
-	"// ==UserScript==\n// @name         ".concat(SCRIPT_INFO.name, "\n// @name:zh-CN   ").concat(SCRIPT_INFO['name-CN'], "\n// @name:zh-TW   ").concat(SCRIPT_INFO['name-CN'], "\n// @namespace    ").concat(SCRIPT_INFO.namespace, "\n// @description  Preload and Autopager\n// @description:zh-CN  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @description:zh-TW  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @author       ").concat(SCRIPT_INFO.author, "\n// @version      ").concat(SCRIPT_INFO.version, "\n// @homepageURL  ").concat(SCRIPT_INFO.homepageURL, "\n// @downloadURL  ").concat(SCRIPT_INFO.downloadURL, "\n// @updateURL    ").concat(SCRIPT_INFO.updateURL, "\n// @supportURL   ").concat(SCRIPT_INFO.feedbackURL, "\n// @icon         ").concat(SCRIPT_INFO.icon, "\n// @require      https://cdn.jsdelivr.net/gh/machsix/gm4-polyfill@2.0/gm4-polyfill-mach6-legacy.js\n// @grant        GM.getValue\n// @grant        GM_getValue\n// @grant        GM.setValue\n// @grant        GM_setValue\n// @grant        GM.notification\n// @grant        GM_notification\n// @grant        GM.xmlHttpRequest\n// @grant        GM_xmlhttpRequest\n// @grant        GM.info\n// @grant        GM_info\n// @grant        GM_registerMenuCommand\n// @grant        GM.registerMenuCommand\n// @connect      wedata.net\n// @connect      github.io\n// @connect      1.1.1.1\n// @run-at       document-idle\n// @include      http*\n// @exclude      http*://mail.google.com/*\n// @exclude      http*://maps.google*\n// @exclude      http*://www.google.com/reader*\n// @exclude      http*://www.google.com/calendar*\n// @exclude      https://docs.google.com/*\n// @exclude      http*://app.yinxiang.com/*\n// @exclude      http*://www.dropbox.com/*\n// @exclude      http*://www.toodledo.com/*\n// @exclude      http*://cloud.feedly.com/*\n// @exclude      http*://weibo.com/*\n// @exclude      http*://w.qq.com/*\n// @exclude      http*://web2.qq.com/*\n// @exclude      http*://openapi.qzone.qq.com/*\n// @exclude      http*://*cloud.vip.xunlei.com/*\n// @exclude      http*://www.wumii.com/*\n// @exclude      http*://pan.baidu.com/*\n// @exclude      http*://yun.baidu.com/*\n// @exclude      http*://www.cnbeta.com/*\n// @exclude      http*://www.youku.com/\n// @exclude      http*://v.youku.com/*\n// @exclude      http*://www.iqiyi.com/*\n// @exclude      http*://www.duokan.com/reader/*\n// @exclude      https://www.kohls.com/*\n// @exclude      http*://list.jd.com/*\n// @exclude      http*://eclick.baidu.com/*\n// @exclude      http*://googleads.g.doubleclick.net/*\n// @exclude      http*://pos.baidu.com/*\n// @exclude      http*://tpc.googlesyndication.com/*\n// @exclude      http*://ad.doubleclick.net/*\n// @exclude      http*://ad.agrantsem.com/*\n// @exclude      http*://www.youtube.com/embed/*\n// @exclude      https://assets.tumblr.com/*\n// @exclude      http*://www.paypal.com/*\n// @exclude      http*://dash.cloudflare.com/*\n// @exclude      http*://assets.tumblr.com/*\n// @exclude      http*://www.tumblr.com/video/*\n// @exclude      http*://*.awsapps.com/*\n// @exclude      http*://www.commcarehq.org/accounts/login/*\n// @exclude      http*://simkl.com/*\n// ==/UserScript==\n");
+	// "// ==UserScript==\n// @name         ".concat(SCRIPT_INFO.name, "\n// @name:zh-CN   ").concat(SCRIPT_INFO['name-CN'], "\n// @name:zh-TW   ").concat(SCRIPT_INFO['name-CN'], "\n// @namespace    ").concat(SCRIPT_INFO.namespace, "\n// @description  Preload and Autopager\n// @description:zh-CN  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @description:zh-TW  \u9884\u8BFB+\u7FFB\u9875..\u5168\u52A0\u901F\u4F60\u7684\u6D4F\u89C8\u4F53\u9A8C\n// @author       ").concat(SCRIPT_INFO.author, "\n// @version      ").concat(SCRIPT_INFO.version, "\n// @homepageURL  ").concat(SCRIPT_INFO.homepageURL, "\n// @downloadURL  ").concat(SCRIPT_INFO.downloadURL, "\n// @updateURL    ").concat(SCRIPT_INFO.updateURL, "\n// @supportURL   ").concat(SCRIPT_INFO.feedbackURL, "\n// @icon         ").concat(SCRIPT_INFO.icon, "\n// @require      https://cdn.jsdelivr.net/gh/machsix/gm4-polyfill@2.0/gm4-polyfill-mach6-legacy.js\n// @grant        GM.getValue\n// @grant        GM_getValue\n// @grant        GM.setValue\n// @grant        GM_setValue\n// @grant        GM.notification\n// @grant        GM_notification\n// @grant        GM.xmlHttpRequest\n// @grant        GM_xmlhttpRequest\n// @grant        GM.info\n// @grant        GM_info\n// @grant        GM_registerMenuCommand\n// @grant        GM.registerMenuCommand\n// @connect      wedata.net\n// @connect      github.io\n// @connect      1.1.1.1\n// @run-at       document-idle\n// @include      http*\n// @exclude      http*://mail.google.com/*\n// @exclude      http*://maps.google*\n// @exclude      http*://www.google.com/reader*\n// @exclude      http*://www.google.com/calendar*\n// @exclude      https://docs.google.com/*\n// @exclude      http*://app.yinxiang.com/*\n// @exclude      http*://www.dropbox.com/*\n// @exclude      http*://www.toodledo.com/*\n// @exclude      http*://cloud.feedly.com/*\n// @exclude      http*://weibo.com/*\n// @exclude      http*://w.qq.com/*\n// @exclude      http*://web2.qq.com/*\n// @exclude      http*://openapi.qzone.qq.com/*\n// @exclude      http*://*cloud.vip.xunlei.com/*\n// @exclude      http*://www.wumii.com/*\n// @exclude      http*://pan.baidu.com/*\n// @exclude      http*://yun.baidu.com/*\n// @exclude      http*://www.cnbeta.com/*\n// @exclude      http*://www.youku.com/\n// @exclude      http*://v.youku.com/*\n// @exclude      http*://www.iqiyi.com/*\n// @exclude      http*://www.duokan.com/reader/*\n// @exclude      https://www.kohls.com/*\n// @exclude      http*://list.jd.com/*\n// @exclude      http*://eclick.baidu.com/*\n// @exclude      http*://googleads.g.doubleclick.net/*\n// @exclude      http*://pos.baidu.com/*\n// @exclude      http*://tpc.googlesyndication.com/*\n// @exclude      http*://ad.doubleclick.net/*\n// @exclude      http*://ad.agrantsem.com/*\n// @exclude      http*://www.youtube.com/embed/*\n// @exclude      https://assets.tumblr.com/*\n// @exclude      http*://www.paypal.com/*\n// @exclude      http*://dash.cloudflare.com/*\n// @exclude      http*://assets.tumblr.com/*\n// @exclude      http*://www.tumblr.com/video/*\n// @exclude      http*://*.awsapps.com/*\n// @exclude      http*://www.commcarehq.org/accounts/login/*\n// @exclude      http*://simkl.com/*\n// ==/UserScript==\n");
 
 	const Tween = {
 	  Linear: function Linear(t, b, c, d) {
@@ -7529,24 +7529,24 @@
 	    const today = new Date();
 	    if (today > this.expire) {
 	      const promises = this.providers.map(x => x.updateRule(lastUpdate));
-	      await Promise.all(promises).then(values => {
-	        const status = values.every(x => x.ok);
-	        if (status) {
-	          this.rule = values.map(_ref => {
-	            let {
-	              value
-	            } = _ref;
-	            return value ? value : this.rule;
-	          });
-	          this.expire = new Date(+today + this.updatePeriodInDay * 24 * 60 * 60 * 1000);
-	          logger.info("[Super-preloader]", "[UpdateRule] Next update at: ".concat(this.expire));
-	          this.saveRule();
-	        } else {
-	          this.expire = today;
-	          logger.error("[Super-preloader]", '[UpdateRule] Fail');
-	          this.saveRule(false);
-	        }
-	      });
+      await Promise.all(promises).then(async values => {
+        const status = values.every(x => x.ok);
+        if (status) {
+          this.rule = values.map(_ref => {
+            let {
+              value
+            } = _ref;
+            return value ? value : this.rule;
+          });
+          this.expire = new Date(+today + this.updatePeriodInDay * 24 * 60 * 60 * 1000);
+          logger.info("[Super-preloader]", "[UpdateRule] Next update at: ".concat(this.expire));
+          await this.saveRule();
+        } else {
+          this.expire = today;
+          logger.error("[Super-preloader]", '[UpdateRule] Fail');
+          await this.saveRule(false);
+        }
+      });
 	    } else {
 	      logger.info("[Super-preloader]", "[UpdateRule] Next update at: ".concat(this.expire));
 	    }
@@ -7795,7 +7795,9 @@
 	 * @param {string} hostname - The hostname to resolve to an IP address.
 	 * @returns {Promise<string>} A promise that resolves to the IPv4 address or '127.0.0.1' on error.
 	 */
+	const serverIpCache = new Map();
 	async function getServerIp(hostname) {
+	  if (serverIpCache.has(hostname)) return serverIpCache.get(hostname);
 	  const ipv4Regex = /^(\d{1,3}\.){3}\d{1,3}$/;
 	  try {
 	    const res = await got$1.get('https://1.1.1.1/dns-query', {
@@ -7811,12 +7813,15 @@
 	    const result = JSON.parse(res.data);
 	    for (const d of result.Answer) {
 	      if (ipv4Regex.test(d.data)) {
+	        serverIpCache.set(hostname, d.data);
 	        return d.data;
 	      }
 	    }
+	    serverIpCache.set(hostname, '127.0.0.1');
 	    return '127.0.0.1';
 	  } catch (error) {
 	    logger.error("[Super-preloader]", 'Error fetching DNS:', error);
+	    serverIpCache.set(hostname, '127.0.0.1');
 	    return '127.0.0.1';
 	  }
 	}
@@ -11603,12 +11608,20 @@
 	            }
 	            div.appendChild(createDOM('a', {
 	              attr: {
-                class: 'sp-sp-nextlink',
-                // target: '_blank',
-                href: currentUrl,
+	                class: 'sp-sp-nextlink',
+	                // target: '_blank',
+	                href: currentUrl,
 	                title: currentUrl
 	              },
-	              innerHTML: pageStr
+	              innerHTML: pageStr,
+	              eventListener: [{
+	                type: 'click',
+	                listener: e => {
+	                  if (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+	                  e.preventDefault();
+	                  location.replace(currentUrl);
+	                }
+	              }]
 	            }));
 	            div.appendChild(createDOM('img', {
 	              attr: {
@@ -11984,7 +11997,7 @@
 	          clearTimeout(timeout);
 	          timeout = setTimeout(scroll, 100);
 	        }
-	        window.addEventListener('scroll', timeoutfn, false);
+	        window.addEventListener('scroll', timeoutfn, { passive: true });
 	        remove.push(function () {
 	          window.removeEventListener('scroll', timeoutfn, false);
 	        });
@@ -12949,10 +12962,15 @@
 
 	  // ====================  functions  ==============================
 	  function handleLazyImgSrc(rule, doc) {
-	    const imgAttrs = rule.split('|');
-	    imgAttrs.forEach(function (attr) {
-	      attr = attr.trim();
-	      [].forEach.call(doc.querySelectorAll('img[' + attr + ']'), function (img) {
+	    const imgAttrs = rule.split('|').map(function (attr) {
+	      return attr.trim();
+	    }).filter(Boolean);
+	    if (imgAttrs.length === 0) return;
+	    const selector = imgAttrs.map(function (attr) {
+	      return 'img[' + attr + ']';
+	    }).join(',');
+	    [].forEach.call(doc.querySelectorAll(selector), function (img) {
+	      imgAttrs.forEach(function (attr) {
 	        const newSrc = img.getAttribute(attr);
 	        if (newSrc && newSrc != img.src) {
 	          img.setAttribute('src', newSrc);
@@ -13080,17 +13098,12 @@
 	  }
 	  function getFloatWindowWidth() {
 	    const el = document.getElementById('sp-fw-container');
-	    /** @type {HTMLElement} */
 	    //@ts-ignore
-	    const elc = el.cloneNode(true);
-	    elc.id = "".concat(el.id);
-	    elc.style.visibility = 'hidden';
-	    //@ts-ignore
-	    elc.querySelector('#sp-fw-content').style.display = 'block';
-	    document.body.appendChild(elc);
-	    //@ts-ignore
-	    const width = elc.querySelector('#sp-fw-content').offsetWidth;
-	    elc.remove();
+	    const spanel = el.querySelector('#sp-fw-content');
+	    const wasVisible = spanel.style.display;
+	    spanel.style.display = 'block';
+	    const width = spanel.offsetWidth;
+	    spanel.style.display = wasVisible;
 	    return width;
 	  }
 
