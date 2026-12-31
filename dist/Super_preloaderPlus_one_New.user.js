@@ -7,7 +7,7 @@
 // @description:zh-CN  预读+翻页..全加速你的浏览体验
 // @description:zh-TW  预读+翻页..全加速你的浏览体验
 // @author       Mach6
-// @version      8.0.1.6
+// @version      8.0.1.7
 // @homepageURL  https://github.com/downroad/Super-preloader
 // @downloadURL  https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
 // @updateURL    https://github.com/downroad/Super-preloader/raw/refs/heads/downroad-patch/dist/Super_preloaderPlus_one_New.user.js
@@ -5091,7 +5091,7 @@
 	  }
 	}
 
-	var version="8.0.1.6";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
+	var version="8.0.1.7";var author="Mach6";var license="GPL-3.0";var bugs={url:"https://github.com/downroad/Super-preloader/issues"};var homepage="https://github.com/downroad/Super-preloader";var pkg = {version:version,author:author,license:license,bugs:bugs,homepage:homepage};
 
 	// Information of script
 	const now = new Date();
@@ -7795,9 +7795,7 @@
 	 * @param {string} hostname - The hostname to resolve to an IP address.
 	 * @returns {Promise<string>} A promise that resolves to the IPv4 address or '127.0.0.1' on error.
 	 */
-	const serverIpCache = new Map();
 	async function getServerIp(hostname) {
-	  if (serverIpCache.has(hostname)) return serverIpCache.get(hostname);
 	  const ipv4Regex = /^(\d{1,3}\.){3}\d{1,3}$/;
 	  try {
 	    const res = await got$1.get('https://dns.alidns.com/resolve', {
@@ -7813,15 +7811,12 @@
 	    const result = JSON.parse(res.data);
 	    for (const d of result.Answer) {
 	      if (ipv4Regex.test(d.data)) {
-	        serverIpCache.set(hostname, d.data);
 	        return d.data;
 	      }
 	    }
-	    serverIpCache.set(hostname, '127.0.0.1');
 	    return '127.0.0.1';
 	  } catch (error) {
 	    logger.error("[Super-preloader]", 'Error fetching DNS:', error);
-	    serverIpCache.set(hostname, '127.0.0.1');
 	    return '127.0.0.1';
 	  }
 	}
